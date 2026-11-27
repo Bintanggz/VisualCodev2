@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-graphite-950: #0B0C0B;
+  --color-graphite-900: #101211;
+  --color-graphite-850: #161917;
+  --color-graphite-800: #1D211F;
+  --color-graphite-700: #2A302D;
+  --color-graphite-600: #3F4743;
+  --color-offwhite-100: #F3F2ED;
+  --color-offwhite-200: #D9D8D2;
+  --color-lime-400: #D4F78B;
+  --color-lime-500: #C5F467;
+  --color-lime-900: #1E2B0D;
+  --color-muted-400: #9EA5A0;
+  --color-muted-500: #707672;
+  --color-danger: #FF4D4D;
+
+  --font-display: var(--font-space-grotesk), sans-serif;
+  --font-body: var(--font-inter), sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), monospace;
+}
+
+@layer base {
+  :root {
+    --canvas: #101211;
+    --foreground: #F3F2ED;
+  }
+
+  * {
+    border-color: rgba(243, 242, 237, 0.12);
+  }
+
+  html {
+    background-color: var(--canvas);
+    color: var(--foreground);
+    scroll-behavior: smooth;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--canvas);
+    color: var(--foreground);
+    min-height: 100vh;
+    overflow-x: hidden;
+    font-family: var(--font-body);
+  }
+
+  ::selection {
+    background-color: #C5F467;
+    color: #101211;
+  }
+
+  :focus-visible {
+    outline: 2px solid #C5F467;
+    outline-offset: 3px;
+  }
+}
+
+/* Custom architectural hairline pattern */
+.bg-grid-pattern {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(243, 242, 237, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(243, 242, 237, 0.035) 1px, transparent 1px);
+}
+
+/* Monospace scanline accent */
+.scanline-overlay {
+  background: linear-gradient(
+    to bottom,
+    rgba(255,255,255,0),
+    rgba(255,255,255,0) 50%,
+    rgba(0, 0, 0, 0.25) 50%,
+    rgba(0, 0, 0, 0.25)
+  );
+  background-size: 100% 4px;
+}

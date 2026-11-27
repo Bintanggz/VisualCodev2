@@ -1,0 +1,22 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js
+/.next/
+/out/
+next-env.d.ts
+
+# TypeScript
+*.tsbuildinfo
+
+# Local env
+.env*
+
+# Workflow scratch & build logs
+/scrollcraft/
+
+# OS & editor
+.DS_Store
+Thumbs.db
